@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BuildHer Co | Construction Accounting &amp; Financial Guidance in Tampa Bay</title>
+<meta name="description" content="BuildHer Co delivers expert financial guidance, bookkeeping and consulting for contractors and project-based businesses in Tampa Bay, rooted in construction expertise and driven by faith and integrity.">
+<meta name="theme-color" content="#171415">
+<link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BuildHer Co">
+<meta property="og:title" content="BuildHer Co | The financial partner your business was built for">
+<meta property="og:description" content="Construction accounting, job costing, AIA billing and WIP reporting for contractors. Woman-owned, faith and integrity driven.">
+<meta property="og:image" content="https://buildherco.net/assets/og-image.png">
+<meta property="og:url" content="https://buildherco.net/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://buildherco.net/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"BuildHer Co","url":"https://buildherco.net/","email":"buildhercollc@gmail.com","description":"Construction accounting, bookkeeping, job costing, AIA billing, WIP reporting and financial consulting for contractors and project-based businesses.","areaServed":["Tampa Bay, FL","Florida"],"founder":{"@type":"Person","name":"Stephanie Hinson"},"slogan":"Building Businesses, Finances and Strong Foundations through Faith and Integrity"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Gilda+Display&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout: editorial one-pager. Cream paper, dark bands, blueprint grid + dimension lines as the construction detail.
+   Palette chosen by Stephanie: black & rose gold.
+   Rose gold is a metallic gradient (--metal) so it reads as metal, not pink; small text uses a dark rose-brown for contrast. */
+:root {
+  --paper: #F8F3EF;
+  --paper-2: #F0E6E0;
+  --dark: #171415;       /* dark bands, header button, footer (brand black) */
+  --dark-2: #2E2729;
+  --muted: #A88E87;
+  --rose: #B5705F;       /* rose gold, solid fallback */
+  --ink: #1B1718;
+  --ink-soft: #4F4547;
+  --line: #E3D4CC;
+  --on-dark: #F8EFEA;
+  --on-dark-soft: #CFC2BD;
+  --highlight: #EDB9A3;   /* rose gold on dark bands */
+  --rose-ink: #7A3E33;   /* dark rose-brown for small text on cream (readability) */
+  --metal: linear-gradient(115deg, #A4604F 0%, #D99A84 32%, #F6D2C1 50%, #D08C78 66%, #A9675A 100%);
+  --metal-ink: linear-gradient(115deg, #8E4A3E 0%, #BF7562 40%, #D99883 52%, #B06A59 66%, #8A4A3F 100%);
+
+  --f-display: "Gilda Display", "Cormorant Garamond", Georgia, serif;
+  --f-script: "Allura", "Brush Script MT", cursive;
+  --f-body: "Jost", "Avenir Next", "Segoe UI", sans-serif;
+
+  --wrap: 1160px;
+  --gutter: clamp(16px, 4vw, 40px);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--f-body); font-weight: 300; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding-inline: var(--gutter); }
+
+h1, h2, h3 { font-family: var(--f-display); font-weight: 400; line-height: 1.12; margin: 0; text-wrap: balance; letter-spacing: -0.005em; }
+h1 { font-size: clamp(2.6rem, 5.6vw, 4.6rem); }
+h2 { font-size: clamp(2.1rem, 4vw, 3.3rem); }
+h3 { font-size: 1.45rem; }
+.script { font-family: var(--f-script); font-weight: 400; font-size: 1.3em; line-height: 0.95; color: var(--rose); padding-inline: 0.08em; }
+
+p { margin: 0; }
+.eyebrow {
+  font-family: var(--f-body); font-weight: 500; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--dark-2);
+}
+.lede { font-size: 1.12rem; color: var(--ink-soft); max-width: 58ch; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 0.6em; text-decoration: none; cursor: pointer;
+  font-family: var(--f-body); font-weight: 500; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase;
+  padding: 1.05em 1.8em; border: 1px solid var(--dark); background: var(--dark); color: var(--on-dark);
+  transition: background .2s, color .2s, border-color .2s;
+}
+.btn:hover { background: var(--dark-2); border-color: var(--dark-2); }
+.btn.ghost { background: transparent; color: var(--dark); }
+.btn.ghost:hover { background: var(--dark); color: var(--on-dark); }
+.btn.light { background: var(--on-dark); color: var(--dark); border-color: var(--on-dark); }
+.btn.light:hover { background: transparent; color: var(--on-dark); }
+
+/* Dimension line: the drafting mark used under section labels */
+.dim { display: flex; align-items: center; gap: 12px; color: var(--rose-ink); font-family: var(--f-body); font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 500; }
+.dim::before, .dim::after { content: ""; height: 1px; background: currentColor; flex: 1; max-width: 64px; position: relative; }
+.dim.left::before { display: none; }
+.dim.left::after { max-width: 80px; }
+
+/* ---------- Header ---------- */
+.site-head { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.head-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 14px; }
+/* Logo files live in assets/logo (SVG). Header uses full color, footer uses the reversed (dark-background) version. */
+.brand { display: inline-flex; align-items: center; }
+.brand img { height: 54px; width: auto; display: block; }
+.nav { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 34px); }
+.nav a.link { text-decoration: none; font-size: 0.76rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400; color: var(--ink); }
+.nav a.link:hover { color: var(--rose); }
+.nav .btn { padding: 0.85em 1.3em; }
+.menu-btn { display: none; background: none; border: 1px solid var(--dark); color: var(--dark); font: 500 0.72rem/1 var(--f-body); letter-spacing: 0.2em; text-transform: uppercase; padding: 0.8em 1em; cursor: pointer; }
+@media (max-width: 860px) {
+  .menu-btn { display: inline-block; }
+  .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; gap: 0; background: var(--paper); border-bottom: 1px solid var(--line); padding: 8px var(--gutter) 20px; }
+  .nav.open { display: flex; }
+  .nav a.link { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .nav .btn { margin-top: 16px; justify-content: center; }
+}
+
+/* ---------- Photos ---------- */
+img.photo { display: block; width: 100%; height: auto; object-fit: cover; background: var(--muted); }
+img.photo.fade { background: none; }
+.photo {
+  position: relative; overflow: hidden; background-color: var(--muted);
+  background-image:
+    linear-gradient(160deg, color-mix(in srgb, var(--dark) 25%, transparent), color-mix(in srgb, var(--dark) 70%, transparent)),
+    linear-gradient(color-mix(in srgb, var(--on-dark) 14%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--on-dark) 14%, transparent) 1px, transparent 1px);
+  background-size: auto, 28px 28px, 28px 28px;
+  max-width: 100%;
+}
+.photo .tag {
+  position: absolute; left: 16px; bottom: 16px; right: 16px;
+  font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: var(--on-dark);
+  display: flex; gap: 10px; align-items: center;
+}
+.photo .tag::before { content: ""; width: 18px; height: 1px; background: currentColor; }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; padding-block: clamp(48px, 7vw, 96px) clamp(56px, 8vw, 110px); overflow: hidden; }
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 56px 56px; opacity: 0.45;
+  mask-image: linear-gradient(100deg, transparent 30%, #000 75%);
+  -webkit-mask-image: linear-gradient(100deg, transparent 30%, #000 75%);
+}
+.hero-grid { position: relative; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+.hero-copy { display: grid; gap: 26px; min-width: 0; }
+.hero h1 .script { font-size: 1.35em; }
+.hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+.hero-art { position: relative; min-width: 0; }
+.hero-art .photo { aspect-ratio: 4 / 5; }
+.hero-art .photo .tag { top: 18px; bottom: auto; }
+.spec {
+  position: absolute; left: -36px; bottom: 36px; background: var(--paper); border: 1px solid var(--line);
+  padding: 18px 22px; display: grid; gap: 4px; box-shadow: 0 18px 40px -24px rgba(34,38,28,.45); max-width: 240px;
+}
+.spec b { font-family: var(--f-display); font-weight: 400; font-size: 2.4rem; line-height: 1; color: var(--dark); }
+.spec span { font-size: 0.82rem; color: var(--ink-soft); line-height: 1.45; }
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-art { max-width: 460px; }
+  .spec { left: 16px; bottom: -28px; }
+  .hero { padding-bottom: 80px; }
+}
+
+/* ---------- Mission band ---------- */
+.band { background: var(--dark); color: var(--on-dark); padding-block: clamp(48px, 6vw, 80px); text-align: center; }
+.band .dim { justify-content: center; color: var(--on-dark-soft); }
+.band blockquote { margin: 18px auto 0; max-width: 30ch; font-family: var(--f-display); font-size: clamp(1.8rem, 3.4vw, 2.7rem); line-height: 1.25; text-wrap: balance; }
+.band .script { color: var(--highlight); }
+
+/* ---------- Sections ---------- */
+section.sec { padding-block: clamp(64px, 9vw, 120px); }
+.sec-head { display: grid; gap: 18px; max-width: 720px; margin-bottom: clamp(36px, 5vw, 60px); }
+.sec-head.center { margin-inline: auto; text-align: center; justify-items: center; }
+
+/* Who we serve */
+.serve { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--dark); }
+.serve article { padding: 28px 24px 30px 0; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.serve article + article { padding-left: 24px; border-left: 1px solid var(--line); }
+.serve .ico { width: 34px; height: 34px; color: var(--rose); }
+.serve p { font-size: 0.97rem; color: var(--ink-soft); }
+.area { margin-top: 36px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.area .eyebrow { margin-right: 8px; }
+.chip { border: 1px solid var(--line); padding: 7px 14px; font-size: 0.82rem; border-radius: 999px; background: var(--paper); }
+@media (max-width: 900px) {
+  .serve { grid-template-columns: 1fr 1fr; }
+  .serve article:nth-child(3) { padding-left: 0; border-left: 0; }
+  .serve article:nth-child(n+3) { border-top: 1px solid var(--line); }
+}
+@media (max-width: 520px) {
+  .serve { grid-template-columns: 1fr; }
+  .serve article + article { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+}
+
+/* Empathy split */
+.split { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.split .photo { aspect-ratio: 5 / 4; }
+.split-copy { display: grid; gap: 22px; min-width: 0; }
+.split-copy p { color: var(--ink-soft); }
+@media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
+
+/* Services */
+.services { background: var(--paper-2); }
+.svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.svc { background: var(--paper); padding: 34px 30px 36px; display: grid; gap: 14px; align-content: start; min-width: 0; }
+.svc .ico { width: 36px; height: 36px; color: var(--dark); }
+.svc p { color: var(--ink-soft); font-size: 0.97rem; }
+.svc .ref { font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rose-ink); font-weight: 500; }
+@media (max-width: 900px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .svc-grid { grid-template-columns: 1fr; } }
+
+/* Why */
+.why { background: linear-gradient(100deg, color-mix(in srgb, var(--dark) 94%, transparent) 35%, color-mix(in srgb, var(--dark) 80%, transparent)), var(--dark); color: var(--on-dark); }
+.why .eyebrow, .why .dim { color: var(--highlight); }
+.why .lede { color: var(--on-dark-soft); }
+.why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 56px; }
+.why-item { display: grid; grid-template-columns: 22px 1fr; gap: 6px 16px; padding-block: 26px; border-top: 1px solid color-mix(in srgb, var(--on-dark) 22%, transparent); }
+.why-item svg { width: 20px; height: 20px; color: var(--highlight); margin-top: 6px; }
+.why-item h3 { font-size: 1.35rem; }
+.why-item p { grid-column: 2; color: var(--on-dark-soft); font-size: 0.97rem; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: clamp(48px, 6vw, 72px); border-top: 1px solid color-mix(in srgb, var(--on-dark) 22%, transparent); }
+.stat { padding: 30px 28px 0 0; display: grid; gap: 8px; align-content: start; }
+.stat + .stat { padding-left: 28px; border-left: 1px solid color-mix(in srgb, var(--on-dark) 22%, transparent); }
+.stat b { font-family: var(--f-display); font-weight: 400; font-size: clamp(3rem, 6vw, 4.6rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--on-dark-soft); font-size: 0.95rem; max-width: 30ch; }
+@media (max-width: 760px) {
+  .why-grid { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr; }
+  .stat + .stat { padding-left: 0; border-left: 0; border-top: 1px solid color-mix(in srgb, var(--on-dark) 22%, transparent); margin-top: 30px; }
+}
+
+/* Packages */
+.pk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+.pk { border: 1px solid var(--line); background: var(--paper); padding: 36px 30px 32px; display: flex; flex-direction: column; gap: 20px; position: relative; min-width: 0; }
+.pk .tier { font-family: var(--f-display); font-size: 2.1rem; color: var(--dark); line-height: 1; }
+.pk .for { font-size: 0.76rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: var(--rose-ink); }
+.pk .price { font-family: var(--f-display); font-size: 1.3rem; padding-block: 14px; border-block: 1px solid var(--line); }
+.pk .price small { display: block; font-family: var(--f-body); font-size: 0.78rem; color: var(--ink-soft); }
+.pk ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; flex: 1; }
+.pk li { display: grid; grid-template-columns: 16px 1fr; gap: 12px; font-size: 0.95rem; align-items: start; }
+.pk li svg { width: 14px; height: 14px; margin-top: 6px; color: var(--muted); }
+.pk .btn { justify-content: center; }
+.pk.feature { background: var(--dark); color: var(--on-dark); border-color: var(--dark); }
+.pk.feature .tier { color: var(--on-dark); }
+.pk.feature .for { color: var(--highlight); }
+.pk.feature .price { border-color: color-mix(in srgb, var(--on-dark) 25%, transparent); }
+.pk.feature .price small { color: var(--on-dark-soft); }
+.pk.feature li svg { color: var(--highlight); }
+.pk .badge { position: absolute; top: -13px; left: 30px; background: var(--metal); color: var(--ink); font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; padding: 6px 12px; }
+.alacarte { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: center; text-align: center; font-size: 0.95rem; color: var(--ink-soft); }
+.alacarte strong { font-weight: 500; color: var(--ink); }
+@media (max-width: 900px) { .pk-grid { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; } }
+
+/* About */
+.about { background: var(--paper-2); }
+.about-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: clamp(32px, 6vw, 88px); align-items: start; }
+.about-art { position: sticky; top: 100px; }
+.about-art .photo { aspect-ratio: 3 / 4; }
+.about-copy { display: grid; gap: 22px; min-width: 0; }
+.about-copy > p { color: var(--ink-soft); }
+.hello { font-family: var(--f-script); font-size: 2.6rem; color: var(--rose); line-height: 1; }
+.pull { margin: 10px 0; padding: 4px 0 4px 26px; border-left: 2px solid var(--rose); font-family: var(--f-display); font-size: 1.6rem; line-height: 1.35; color: var(--dark); }
+.pull cite { display: block; margin-top: 10px; font-family: var(--f-body); font-style: normal; font-size: 0.76rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); }
+.creds { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--dark); margin-top: 10px; }
+.cred { padding: 18px 18px 18px 0; border-bottom: 1px solid var(--line); display: grid; gap: 2px; min-width: 0; }
+.cred:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--line); }
+.cred b { font-weight: 500; font-size: 0.98rem; }
+.cred span { font-size: 0.86rem; color: var(--ink-soft); }
+@media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } .about-art { position: static; max-width: 420px; } }
+@media (max-width: 520px) { .creds { grid-template-columns: 1fr; } .cred:nth-child(even) { padding-left: 0; border-left: 0; } }
+
+/* Beyond the business */
+.beyond-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(32px, 6vw, 88px); align-items: start; }
+.beyond-list { display: grid; gap: 0; border-top: 1px solid var(--dark); min-width: 0; }
+.beyond-list article { padding-block: 24px; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+.beyond-list article p { color: var(--ink-soft); }
+.beyond-list .pull { margin-top: 28px; }
+@media (max-width: 860px) { .beyond-grid { grid-template-columns: 1fr; } }
+
+/* Values */
+.values { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+.value { padding: 0 28px; display: grid; gap: 12px; align-content: start; border-left: 1px solid var(--line); min-width: 0; }
+.value:first-child { border-left: 0; padding-left: 0; }
+.value .num { font-family: var(--f-display); font-size: 1rem; color: var(--rose-ink); letter-spacing: 0.1em; }
+.value h3 { font-size: 1.8rem; }
+.value p { color: var(--ink-soft); font-size: 0.96rem; }
+@media (max-width: 900px) {
+  .values { grid-template-columns: 1fr 1fr; gap: 40px 0; }
+  .value:nth-child(3) { border-left: 0; padding-left: 0; }
+}
+@media (max-width: 520px) { .values { grid-template-columns: 1fr; } .value { border-left: 0; padding-left: 0; padding-right: 0; } }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(32px, 6vw, 80px); align-items: start; }
+.contact-info { display: grid; gap: 26px; min-width: 0; }
+.info-list { display: grid; gap: 0; border-top: 1px solid var(--dark); }
+.info-list div { padding-block: 16px; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
+.info-list .eyebrow { font-size: 0.72rem; color: var(--rose-ink); }
+.copyable { display: inline-flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.copy-btn { background: none; border: 1px solid var(--line); font: 500 0.66rem/1 var(--f-body); letter-spacing: 0.16em; text-transform: uppercase; padding: 6px 10px; cursor: pointer; color: var(--ink-soft); }
+form.card { background: var(--paper-2); padding: clamp(24px, 4vw, 44px); display: grid; gap: 18px; border: 1px solid var(--line); min-width: 0; }
+.field { display: grid; gap: 6px; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media (max-width: 560px) { .row2 { grid-template-columns: 1fr; } }
+label { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: var(--dark-2); }
+input, select, textarea {
+  font: 300 1rem/1.4 var(--f-body); color: var(--ink); background: var(--paper); border: 1px solid var(--line);
+  padding: 13px 14px; border-radius: 0; width: 100%; min-width: 0;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--dark); box-shadow: 0 0 0 3px color-mix(in srgb, var(--muted) 35%, transparent); }
+textarea { min-height: 120px; resize: vertical; }
+.thanks { font-family: var(--f-display); font-size: 1.4rem; color: var(--dark); }
+@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* Final CTA + footer */
+.cta-band { background: linear-gradient(color-mix(in srgb, var(--dark) 80%, transparent), color-mix(in srgb, var(--dark) 88%, transparent)), var(--dark); color: var(--on-dark); text-align: center; padding-block: clamp(56px, 7vw, 96px); position: relative; overflow: hidden; }
+.cta-band::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(color-mix(in srgb, var(--on-dark) 7%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--on-dark) 7%, transparent) 1px, transparent 1px); background-size: 56px 56px; pointer-events: none; }
+.cta-band .wrap { position: relative; display: grid; gap: 22px; justify-items: center; }
+.cta-band h2 .script, .cta-band .dim { color: var(--highlight); }
+.cta-band p { color: var(--on-dark-soft); max-width: 52ch; }
+footer { background: var(--ink); color: var(--on-dark-soft); padding-block: 44px; font-size: 0.88rem; }
+.foot-row { display: flex; flex-wrap: wrap; gap: 20px 40px; justify-content: space-between; align-items: center; }
+footer .brand img { height: 56px; }
+footer nav { display: flex; gap: 24px; flex-wrap: wrap; }
+footer nav a { text-decoration: none; letter-spacing: 0.16em; text-transform: uppercase; font-size: 0.72rem; }
+footer nav a:hover { color: var(--on-dark); }
+.foot-meta { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(239,234,221,.14); display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 0.8rem; }
+
+}
+/* Rose gold metallic text (placed last so it wins over solid fallbacks) */
+@supports (-webkit-background-clip: text) or (background-clip: text) {
+  .script, .hello, .spec b { background: var(--metal-ink); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .band .script, .why .script, .cta-band .script, .stat b { background: var(--metal); -webkit-background-clip: text; background-clip: text; color: transparent; }
+}</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 16 16"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-gc" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 32h28M8 32V16l10-8 10 8v16"/><path d="M14 32v-9h8v9"/></g></symbol>
+    <symbol id="i-trade" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 28l12-12"/><path d="M19 9a6 6 0 0 0 8 8l3-3-5-5z"/><circle cx="8" cy="28" r="2.5"/></g></symbol>
+    <symbol id="i-custom" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 30h26M7 30V14h22v16"/><path d="M5 14L18 5l13 9"/><path d="M12 30v-8h5v8M21 19h5v5h-5z"/></g></symbol>
+    <symbol id="i-project" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 30L30 6M6 30h8M6 30v-8"/><path d="M11 25l2 2M15 21l2 2M19 17l2 2M23 13l2 2"/></g></symbol>
+    <symbol id="i-ledger" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="7" y="5" width="22" height="26"/><path d="M12 12h12M12 17h12M12 22h7M7 5v26"/></g></symbol>
+    <symbol id="i-aia" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 4h13l6 6v22H9z"/><path d="M22 4v6h6M13 16h11M13 20h11M13 24h6"/></g></symbol>
+    <symbol id="i-wip" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 31h26"/><rect x="8" y="20" width="4" height="11"/><rect x="16" y="13" width="4" height="18"/><rect x="24" y="7" width="4" height="24"/></g></symbol>
+    <symbol id="i-cost" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="18" cy="18" r="12"/><path d="M18 18V9M18 18l7 4"/></g></symbol>
+    <symbol id="i-lien" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="7" y="6" width="22" height="25"/><path d="M12 13h12M12 18h12"/><path d="M13 25c2-3 3 2 5-1s3 2 5 0"/></g></symbol>
+    <symbol id="i-qb" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="5" y="7" width="26" height="17"/><path d="M13 30h10M18 24v6M10 17l4-4 4 4 6-6"/></g></symbol>
+    <symbol id="i-mark" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 18h16M4 18V8l6-5 6 5v10"/></g></symbol>
+  </defs>
+</svg>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#top" aria-label="BuildHer Co home"><img src="assets/logo/buildherco-horizontal-fullcolor.svg" alt="BuildHer Co" width="973" height="230"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav class="nav" id="siteNav">
+      <a class="link" href="#services">Services</a>
+      <a class="link" href="#packages">Packages</a>
+      <a class="link" href="#about">About</a>
+      <a class="link" href="#contact">Contact</a>
+      <a class="btn" href="#contact">Book a Consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="dim left">Construction financial specialists · Tampa Bay</p>
+        <h1>The financial partner your business was <span class="script">built</span> for.</h1>
+        <p class="lede">BuildHer Co delivers expert financial guidance, bookkeeping and consulting for contractors and project-based businesses, rooted in construction expertise and driven by faith and integrity.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#contact">Schedule a Consultation</a>
+          <a class="btn ghost" href="#services">View Services</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img class="photo fade" src="assets/photos/stephanie-jobsite.webp" width="819" height="1024" alt="Stephanie Hinson walking a construction site with a tablet under her arm, crews working behind her" fetchpriority="high">
+        <div class="spec"><b>~20 yrs</b><span>in construction finance across suppliers, builders and lenders</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <div class="band">
+    <div class="wrap">
+      <p class="dim">Our mission</p>
+      <blockquote>Building businesses, finances and strong foundations through <span class="script">faith</span> and integrity.</blockquote>
+    </div>
+  </div>
+
+  <!-- WHO WE SERVE -->
+  <section class="sec" id="serve">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Who we serve</p>
+        <h2>Built for the <span class="script">builders.</span></h2>
+        <p class="lede">Small contractors and trades carry the work that builds our world. We specialize in the financial complexity that makes your industry unique.</p>
+      </div>
+      <div class="serve">
+        <article><svg class="ico"><use href="#i-gc"/></svg><h3>General Contractors</h3><p>Full-cycle project accounting, WIP schedules and draw management across multiple active jobs.</p></article>
+        <article><svg class="ico"><use href="#i-trade"/></svg><h3>Specialty Trades</h3><p>Electricians, plumbers, HVAC and other specialty contractors managing job costing and subcontractor payments.</p></article>
+        <article><svg class="ico"><use href="#i-custom"/></svg><h3>Custom Builders</h3><p>Custom home builders navigating AIA billing, lien waivers and construction-draw financing requirements.</p></article>
+        <article><svg class="ico"><use href="#i-project"/></svg><h3>Project-Based Businesses</h3><p>Any business that lives and dies by the job, where real-time job costing isn't optional. It's survival.</p></article>
+      </div>
+      <div class="area">
+        <span class="eyebrow">Service area</span>
+        <span class="chip">Greater Tampa Bay</span>
+        <span class="chip">Brandon, FL</span>
+        <span class="chip">Greater Florida</span>
+        <span class="chip">Remote clients welcome</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMPATHY -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap split">
+      <img class="photo" src="assets/photos/contractor-desk.jpg" width="1000" height="800" alt="A tired contractor at a desk buried in paperwork, with invoicing still unchecked on his to-do list" loading="lazy">
+      <div class="split-copy">
+        <p class="eyebrow">We speak your language</p>
+        <h2>Your books should tell the <span class="script">truth</span> about every job.</h2>
+        <p>Most bookkeepers learn construction accounting from a textbook. We learned it from the inside. No one needs to explain what a draw schedule is, how retention works, or why your banker wants a WIP schedule.</p>
+        <p>You run the jobs. We make sure the numbers behind them are clear, current and ready for anyone who asks.</p>
+        <div><a class="btn ghost" href="#about">Meet Stephanie</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Services</p>
+        <h2>Construction finance, done <span class="script">right.</span></h2>
+        <p class="lede">From job costing and WIP reporting to AIA billing and lien waivers, every service is built around how construction actually works.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc"><svg class="ico"><use href="#i-ledger"/></svg><h3>Construction Accounting</h3><p>Monthly bookkeeping built around the way construction works: by job, by phase, by subcontractor.</p></article>
+        <article class="svc"><svg class="ico"><use href="#i-aia"/></svg><h3>AIA Billing</h3><p>Application for Payment preparation, certified payroll and retention tracking for commercial projects.</p><span class="ref">G702 · G703</span></article>
+        <article class="svc"><svg class="ico"><use href="#i-wip"/></svg><h3>WIP Reporting</h3><p>Work-in-progress schedules that show bankers and bonding companies exactly where every job stands.</p></article>
+        <article class="svc"><svg class="ico"><use href="#i-cost"/></svg><h3>Job Costing</h3><p>Real-time cost tracking by job, so you know your true margin before the final invoice, not after.</p></article>
+        <article class="svc"><svg class="ico"><use href="#i-lien"/></svg><h3>Lien Waivers &amp; Permits</h3><p>Conditional and unconditional lien waiver preparation, permit cost tracking and compliance support.</p></article>
+        <article class="svc"><svg class="ico"><use href="#i-qb"/></svg><h3>Software Implementation</h3><p>QuickBooks setup, chart of accounts configuration and system design for construction-specific workflows.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="sec why">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Why BuildHer Co</p>
+        <h2>We've sat where your <span class="script">banker</span> sits.</h2>
+        <p class="lede">Nearly two decades on the supply, building and lending sides of the industry, now working for you.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item"><svg><use href="#i-mark"/></svg><h3>Industry-first, not bookkeeping-first</h3><p>We understand draw schedules, retention, bonding and lien releases because we've worked on every side of the transaction.</p></div>
+        <div class="why-item"><svg><use href="#i-mark"/></svg><h3>Real-time job visibility</h3><p>You'll always know where each job stands financially, before the final draw instead of after.</p></div>
+        <div class="why-item"><svg><use href="#i-mark"/></svg><h3>Lender-ready financials</h3><p>Reports structured to satisfy what banks and bonding companies actually ask for, because we used to be on that side of the desk.</p></div>
+        <div class="why-item"><svg><use href="#i-mark"/></svg><h3>Women-owned perspective</h3><p>Bringing new voices and high standards to a relationship-driven industry.</p></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>~20</b><span>Years of construction finance experience across material suppliers, builders and lenders</span></div>
+        <div class="stat"><b>3</b><span>Sides of the industry (supply, construction and lending) for a full view of how money moves on a project</span></div>
+        <div class="stat"><b>1</b><span>Dedicated financial partner who understands your industry and is invested in your growth</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="sec" id="packages">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="dim">Packages</p>
+        <h2>Packages built around your <span class="script">jobs.</span></h2>
+        <p class="lede">Three monthly tiers designed around the real scope of construction bookkeeping. Every quote is tailored after a conversation about your jobs and accounts, and every package includes onboarding, dedicated support and monthly financials.</p>
+      </div>
+      <div class="pk-grid">
+        <article class="pk">
+          <div><p class="for">For solo trades &amp; startups</p><p class="tier">Foundation</p></div>
+          <p class="price">Custom quote<small>Monthly · based on your scope</small></p>
+          <ul>
+            <li><svg><use href="#i-check"/></svg>Up to 75 transactions/month</li>
+            <li><svg><use href="#i-check"/></svg>Up to 2 bank/credit accounts</li>
+            <li><svg><use href="#i-check"/></svg>Up to 3 active jobs</li>
+            <li><svg><use href="#i-check"/></svg>Monthly bank reconciliation</li>
+            <li><svg><use href="#i-check"/></svg>Profit &amp; Loss by job</li>
+            <li><svg><use href="#i-check"/></svg>QuickBooks Online included</li>
+          </ul>
+          <a class="btn ghost" href="#contact">Get Started</a>
+        </article>
+        <article class="pk feature">
+          <span class="badge">Most popular</span>
+          <div><p class="for">For growing contractors</p><p class="tier">Structural</p></div>
+          <p class="price">Custom quote<small>Monthly · based on your scope</small></p>
+          <ul>
+            <li><svg><use href="#i-check"/></svg>Up to 150 transactions/month</li>
+            <li><svg><use href="#i-check"/></svg>Up to 4 bank/credit accounts</li>
+            <li><svg><use href="#i-check"/></svg>Up to 8 active jobs</li>
+            <li><svg><use href="#i-check"/></svg>Full job costing &amp; reporting</li>
+            <li><svg><use href="#i-check"/></svg>Subcontractor payment tracking</li>
+            <li><svg><use href="#i-check"/></svg>Quarterly review call</li>
+          </ul>
+          <a class="btn light" href="#contact">Get Started</a>
+        </article>
+        <article class="pk">
+          <div><p class="for">For established builders</p><p class="tier">Blueprint</p></div>
+          <p class="price">Custom quote<small>Monthly · based on your scope</small></p>
+          <ul>
+            <li><svg><use href="#i-check"/></svg>Up to 300 transactions/month</li>
+            <li><svg><use href="#i-check"/></svg>Up to 6 bank/credit accounts</li>
+            <li><svg><use href="#i-check"/></svg>Up to 15 active jobs</li>
+            <li><svg><use href="#i-check"/></svg>AIA billing &amp; WIP schedules</li>
+            <li><svg><use href="#i-check"/></svg>Lien waiver management</li>
+            <li><svg><use href="#i-check"/></svg>Permit cost tracking</li>
+          </ul>
+          <a class="btn ghost" href="#contact">Get Started</a>
+        </article>
+      </div>
+      <div class="alacarte">
+        <span><strong>One-off projects:</strong> Cleanups, catch-up books and setups are quoted to fit the work.</span>
+        <span><strong>Need something custom?</strong> We'll build a scope that fits.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-art">
+        <img class="photo fade" src="assets/photos/stephanie-portrait.webp" width="675" height="900" alt="Portrait of Stephanie Hinson, founder of BuildHer Co, smiling at her desk" loading="lazy">
+      </div>
+      <div class="about-copy">
+        <p class="hello">Hi, I'm Stephanie.</p>
+        <h2>A different perspective on a familiar industry.</h2>
+        <p>I founded BuildHer Co after nearly 20 years in construction finance on every side of the industry: as an analyst at material suppliers, inside homebuilding operations, and on the lending side financing the deals.</p>
+        <p>I know what your banker looks for in a WIP schedule. I know why job costing matters before the final draw, not after. I've seen what happens when a contractor's books don't tell the truth about a job, and I built this firm to make sure it never happens to my clients.</p>
+        <p>BuildHer Co is women-owned and operated, built on faith and integrity, and purpose-built for the contractors who build our communities.</p>
+        <div class="creds">
+          <div class="cred"><b>MBA, Management</b><span>University of South Florida</span></div>
+          <div class="cred"><b>BS, Finance</b><span>University of South Florida</span></div>
+          <div class="cred"><b>~20 years construction finance</b><span>Suppliers · homebuilders · lenders</span></div>
+          <div class="cred"><b>Women-owned &amp; operated</b><span>Greater Tampa Bay · Brandon, FL</span></div>
+          <div class="cred"><b>Licensed Florida Realtor</b><span>Future Home Realty Inc.</span></div>
+          <div class="cred"><b>Florida Notary Public</b><span>Active commission</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEYOND THE BUSINESS -->
+  <section class="sec beyond" id="beyond">
+    <div class="wrap beyond-grid">
+      <div class="sec-head" style="margin-bottom:0">
+        <p class="eyebrow">Beyond the business</p>
+        <h2>Faith in action, in every <span class="script">season.</span></h2>
+      </div>
+      <div class="beyond-list">
+        <article><h3>Women's Bible Studies</h3><p>Stephanie leads women's Bible studies at her church, walking alongside other women as they grow in faith and community.</p></article>
+        <article><h3>Guardian ad Litem</h3><p>As a volunteer Guardian ad Litem, she advocates in court for children in the dependency and foster care system, making sure their voices are heard and their best interests come first.</p></article>
+        <article><h3>Community service</h3><p>She volunteers across the Brandon and greater Tampa Bay community, because the people who build a place deserve someone who shows up for them.</p></article>
+        <blockquote class="pull">"I know what it means to rebuild. Showing up for others, in business and in life, is how I give that back."<cite>Stephanie Hinson</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="sec" id="values">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Core values</p>
+        <h2>What we <span class="script">stand</span> on.</h2>
+        <p class="lede">The same principles that build a strong foundation in construction apply to every client relationship we enter.</p>
+      </div>
+      <div class="values">
+        <div class="value"><span class="num">I</span><h3>Faith</h3><p>We believe business done with integrity is a form of stewardship, and we take that seriously in every engagement.</p></div>
+        <div class="value"><span class="num">II</span><h3>Integrity</h3><p>Your books tell the truth. Every number we produce is one we can stand behind, with you, your banker or an auditor.</p></div>
+        <div class="value"><span class="num">III</span><h3>Expertise</h3><p>We don't learn construction accounting on your dime. We bring nearly two decades of direct industry experience to every engagement.</p></div>
+        <div class="value"><span class="num">IV</span><h3>Partnership</h3><p>We work alongside you, not just for you. Your goals are ours, and we stay in it with you as your business grows.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec services" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-info">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's talk about your <span class="script">books.</span></h2>
+        <p class="lede">A 30-minute call is all it takes to know whether we're the right fit. No obligation and no sales pressure, just an honest conversation about your business.</p>
+        <div class="info-list">
+          <div><span class="eyebrow">Email</span><span class="copyable"><a id="email" href="mailto:buildhercollc@gmail.com">buildhercollc@gmail.com</a><button class="copy-btn" id="copyEmail" type="button">Copy</button></span></div>
+          <div><span class="eyebrow">Service area</span><span>Greater Tampa Bay · Brandon, FL · Remote clients welcome</span></div>
+          <div><span class="eyebrow">Response time</span><span>We respond to every inquiry within one business day.</span></div>
+        </div>
+      </div>
+      <!-- Submissions go to a Google Form owned by buildhercollc@gmail.com. -->
+      <form class="card" id="contactForm" novalidate>
+        <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="f-honey">Leave this empty</label><input id="f-honey" name="_honey" tabindex="-1" autocomplete="off"></div>
+        <div class="row2">
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="field"><label for="f-company">Company / trade</label><input id="f-company" name="company" placeholder="e.g. Hinson Electric, specialty trade"></div>
+        <div class="field"><label for="f-interest">I'm interested in</label>
+          <select id="f-interest" name="interest">
+            <option value="">Select a service…</option>
+            <option>Foundation Package</option>
+            <option>Structural Package</option>
+            <option>Blueprint Package</option>
+            <option>À la carte / hourly</option>
+            <option>Not sure, let's talk</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-msg">Anything else we should know?</label><textarea id="f-msg" name="message" placeholder="Number of active jobs, current software, what's not working…"></textarea></div>
+        <div><button class="btn" type="submit">Send Message</button></div>
+        <p class="thanks" id="thanks" role="status" hidden>Thank you. We'll be in touch within one business day.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="cta-band">
+    <div class="wrap">
+      <p class="dim">Ready when you are</p>
+      <h2>Let's build something that <span class="script">lasts.</span></h2>
+      <p>Book a free 30-minute consultation and find out what clear, lender-ready books can do for your business.</p>
+      <a class="btn light" href="#contact">Schedule a Consultation</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="#top" aria-label="BuildHer Co home"><img src="assets/logo/buildherco-horizontal-reversed.svg" alt="BuildHer Co" width="973" height="230"></a>
+      <nav>
+        <a href="#services">Services</a><a href="#packages">Packages</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="foot-meta">
+      <span>© 2026 BuildHer Co LLC · Brandon, FL · buildhercollc@gmail.com</span>
+      <span>Building businesses, finances and strong foundations through faith and integrity.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const nav = document.getElementById('siteNav');
+  menuBtn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }));
+
+  document.getElementById('copyEmail').addEventListener('click', (e) => {
+    const btn = e.currentTarget;
+    const text = document.getElementById('email').textContent;
+    navigator.clipboard.writeText(text).then(() => { btn.textContent = 'Copied'; }).catch(() => {
+      const r = document.createRange(); r.selectNodeContents(document.getElementById('email'));
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Selected';
+    });
+    setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
+  });
+
+  // Filled in from the log of google-form/setup.gs
+  const GOOGLE_FORM = {
+    action: 'https://docs.google.com/forms/d/e/1FAIpQLSeYkLDxNorrMhlessj9KZXDawMBpa2oXb8UnQMk2DRIMq2Qsw/formResponse',
+    entries: { name: 'entry.246438515', email: 'entry.766104575', company: 'entry.1490138158', interest: 'entry.1729229394', message: 'entry.1932723470' }
+  };
+
+  document.getElementById('contactForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = e.currentTarget;
+    const thanks = document.getElementById('thanks');
+    const name = f.querySelector('#f-name'), email = f.querySelector('#f-email');
+    let ok = true;
+    [name, email].forEach(el => { const bad = !el.value.trim() || (el.type === 'email' && !/^\S+@\S+\.\S+$/.test(el.value)); el.style.borderColor = bad ? '#A0522D' : ''; if (bad) ok = false; });
+    if (!ok) return;
+    const done = "Thank you. We'll be in touch within one business day.";
+    if (f.elements._honey.value) { thanks.textContent = done; thanks.hidden = false; return; }
+    if (!GOOGLE_FORM.action) { thanks.textContent = 'This form is not connected yet. Please email buildhercollc@gmail.com.'; thanks.hidden = false; return; }
+    const data = new URLSearchParams();
+    for (const [field, entry] of Object.entries(GOOGLE_FORM.entries)) data.append(entry, f.elements[field].value.trim());
+    const button = f.querySelector('button[type="submit"]');
+    button.disabled = true;
+    try {
+      // Google does not let other sites read its reply, so this only detects connection failures.
+      await fetch(GOOGLE_FORM.action, { method: 'POST', mode: 'no-cors', body: data });
+      thanks.textContent = done;
+      f.reset();
+    } catch (err) { thanks.textContent = 'Something went wrong. Please email buildhercollc@gmail.com.'; }
+    button.disabled = false;
+    thanks.hidden = false;
+  });
+</script>
+</body>
+</html>
